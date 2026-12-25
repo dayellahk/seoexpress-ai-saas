@@ -1,0 +1,17 @@
+# SEOExpress.ai Clone — SEO & GEO Autopilot SaaS
+
+> Autopilot SEO (Google Search) and GEO (Generative Engine Optimization for ChatGPT, Gemini, Perplexity, DeepSeek, Claude, and Meta AI) built for Asian SMBs & e-commerce stores in 10 languages.
+
+## Core Pages
+- [Landing Page (Traditional Chinese)](/zh-tw): Full product overview, live domain audit, 6-industry showcase, pricing, and FAQ.
+- [Landing Page (English)](/en): English product overview.
+- [Free SEO & GEO Site Check](/zh-tw/free-check): Instant 16-point Google SEO & AI GEO site scanner.
+- [14-Chapter Sample Report](/zh-tw/results): Complete interactive audit report for bloomandco.hk.
+- [Pricing](/zh-tw/pricing): Explore, Growth, and Accelerate tiers in NT$, HK$, and US$ with 7-day free trial.
+- [Integrations](/zh-tw/integrations): Shopify, Wix, WordPress / WooCommerce, Cafe24, SHOPLINE, and custom webhooks.
+
+## Free Interactive SEO & GEO Tools
+- [AI Crawler robots.txt Checker](/zh-tw/tools/robots-checker): Checks robots.txt, llms.txt, sitemap.xml, and 16 AI & Search bots.
+- [Schema Markup Generator](/zh-tw/tools/schema-generator): JSON-LD builder for LocalBusiness, FAQPage, Article, and Product.
+- [llms.txt Generator](/zh-tw/tools/llms-txt-generator): Generates clean Markdown llms.txt files for AI assistants.
+- [Internal Link Tool](/zh-tw/tools/internal-link-tools): Finds internal linking anchor opportunities across site pages.
